@@ -1,0 +1,7 @@
+HomePage:
+  trait: //*[@id="nav-logo-sprites"]	
+  searchBox:  
+	ID:	//*[@id="twotabsearchtextbox"]
+  submitSearch: //input[@id="nav-search-submit-button"]
+  drpdwnAll: id="searchDropdownBox"
+  drpdwnAccount: asdas

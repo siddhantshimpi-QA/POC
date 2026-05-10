@@ -1,0 +1,7 @@
+Agents:
+  WebChromeAgent:
+    browser: chrome
+    headless: no
+    stepScreenShot: yes
+    runRemoteServer: false
+    webDriverPath: drivers/chromedriver.exe
